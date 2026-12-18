@@ -1,0 +1,27 @@
+name: Radar GENESIS
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: write
+concurrency: genesis-radar
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Medir actividad
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          python3 radar.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar memoria en el propio repositorio
+        run: |
+          git config user.name 'genesis-bot'
+          git config user.email 'genesis-bot@users.noreply.github.com'
+          git add radar.sqlite
+          git diff --cached --quiet || git commit -m 'Actualizar memoria del radar [skip ci]'
+          git push
