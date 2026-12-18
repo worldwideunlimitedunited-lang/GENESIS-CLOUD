@@ -1,0 +1,47 @@
+name: Telegram GENESIS
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Identificar chat privado o probar destino
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER: ${{ secrets.TELEGRAM_OWNER_ID }}
+        shell: python
+        run: |
+          import json, os, re, time, urllib.request, urllib.parse, urllib.error
+          token = os.environ['TOKEN'].strip()
+          owner = os.environ['OWNER'].strip()
+          if not re.fullmatch(r'[0-9]+:[A-Za-z0-9_-]+', token):
+              raise SystemExit('Revisa TELEGRAM_BOT_TOKEN. Usa solo el token de BotFather.')
+          def api(method, **params):
+              try:
+                  data = urllib.parse.urlencode(params).encode()
+                  with urllib.request.urlopen('https://api.telegram.org/bot'+token+'/'+method, data, timeout=15) as r:
+                      return json.load(r)['result']
+              except urllib.error.HTTPError as e:
+                  raise SystemExit(f'Telegram HTTP {e.code}. Revisa token, chat y webhook.') from None
+              except Exception:
+                  raise SystemExit('Error de red o respuesta inesperada de Telegram.') from None
+          if owner:
+              if not re.fullmatch('[1-9][0-9]*', owner):
+                  raise SystemExit('TELEGRAM_OWNER_ID debe ser un numero positivo.')
+              api('sendMessage', chat_id=owner, text='GENESIS: prueba de entrega correcta. Aun no hay comandos activos.')
+          else:
+              ids = set()
+              for item in api('getUpdates', timeout=0):
+                  m = item.get('message', {})
+                  chat = m.get('chat', {})
+                  if (chat.get('type') == 'private' and m.get('text') == '/id'
+                      and chat.get('id') == m.get('from', {}).get('id')
+                      and m.get('date', 0) >= time.time()-900):
+                      ids.add(chat['id'])
+              if len(ids) != 1:
+                  raise SystemExit('Se necesita un unico chat privado con /id en los ultimos 15 minutos.')
+              uid = ids.pop()
+              api('sendMessage', chat_id=uid, text=f'Tu TELEGRAM_OWNER_ID es {uid}. No lo publiques.')
+          print('Mensaje enviado. Comprueba tu chat privado.')
