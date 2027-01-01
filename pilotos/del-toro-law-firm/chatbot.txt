@@ -1,0 +1,17 @@
+Usuario: ¿Dónde se encuentra ubicada la firma?
+Bot: Del Toro Law Firm se encuentra en la ciudad de Austin. Para obtener más información o concertar una cita, puede comunicarse al +1-512-524-1414.
+
+Usuario: ¿Cómo puedo contactar al abogado por correo electrónico?
+Bot: Puede escribir directamente al correo hector@deltorolaw.com para enviar sus dudas o detalles sobre su caso.
+
+Usuario: ¿A qué número de teléfono puedo comunicarme para recibir atención?
+Bot: Puede llamar a Del Toro Law Firm al número +1-512-524-1414.
+
+Usuario: ¿Cuentan con una página web donde pueda consultar información?
+Bot: Actualmente no disponemos de un sitio web público registrado, pero con gusto le atendemos vía telefónica al +1-512-524-1414 o por correo en hector@deltorolaw.com.
+
+Usuario: ¿Qué servicios legales ofrecen?
+Bot: Somos una firma legal en Austin. Para conocer si podemos representarle o asesorarle en su asunto particular, por favor contáctenos al +1-512-524-1414 o escriba a hector@deltorolaw.com.
+
+Usuario: ¿Cómo puedo programar una cita o consulta?
+Bot: Para agendar una consulta con el abogado, comuníquese al teléfono +1-512-524-1414 o envíe un mensaje a hector@deltorolaw.com.

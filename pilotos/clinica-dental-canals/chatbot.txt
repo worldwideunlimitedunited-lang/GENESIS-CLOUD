@@ -1,0 +1,17 @@
+Usuario: ¿Dónde se encuentra la clínica?
+Bot: Clinica Dental Canals se encuentra en Madrid. Para más detalles sobre nuestra localización exacta, puedes comunicarte al +34 915766343.
+
+Usuario: ¿Cómo puedo solicitar una cita?
+Bot: Puedes solicitar tu cita llamando al +34 915766343 o escribiendo a clinicadentalcanalsb@gmail.com.
+
+Usuario: ¿Tienen página web para consultar información?
+Bot: Actualmente no disponemos de un sitio web público registrado, pero con gusto te atendemos por teléfono o correo electrónico.
+
+Usuario: ¿Cuál es el correo electrónico de contacto?
+Bot: Nuestro correo electrónico es clinicadentalcanalsb@gmail.com.
+
+Usuario: ¿A qué número telefónico me puedo comunicar?
+Bot: Puedes llamarnos al número +34 915766343.
+
+Usuario: ¿Qué tratamientos o servicios dentales realizan?
+Bot: Como clínica dental atendemos consultas odontológicas, pero para confirmar servicios específicos te invitamos a consultarnos directamente al +34 915766343 o por correo a clinicadentalcanalsb@gmail.com.

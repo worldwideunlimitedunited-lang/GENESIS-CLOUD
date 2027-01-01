@@ -1,0 +1,17 @@
+Usuario: ¿Dónde se encuentra ubicada la clínica?
+Bot: Clínica Dental Arte & Diseño está ubicada en la ciudad de Madrid.
+
+Usuario: ¿A qué número de teléfono puedo llamar para comunicarme con ustedes?
+Bot: Puede ponerse en contacto llamando al número +34666056071.
+
+Usuario: ¿Tienen un correo electrónico de contacto?
+Bot: Sí, puede escribirnos a nuestra dirección de correo: info@clinicadentalad.com.
+
+Usuario: ¿Cuentan con una página web oficial?
+Bot: Actualmente no disponemos de un sitio web público registrado, pero con gusto le atendemos por teléfono o correo electrónico.
+
+Usuario: ¿Qué tipo de centro de salud son?
+Bot: Somos una clínica dental que ofrece servicios de dentista en Madrid.
+
+Usuario: ¿Cuáles son sus vías de atención para resolver dudas o solicitar información?
+Bot: Puede comunicarse directamente con nosotros a través del teléfono +34666056071 o por correo electrónico en info@clinicadentalad.com.
